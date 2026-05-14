@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|c:\\users\\svgeo\\desktop\\aspmotoworld-master\\motoworld\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|solutionrelative:motoworld\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|c:\\users\\svgeo\\desktop\\aspmotoworld-master\\motoworld\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|solutionrelative:motoworld\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|c:\\users\\svgeo\\desktop\\aspmotoworld-master\\motoworld\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|solutionrelative:motoworld\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|c:\\users\\svgeo\\desktop\\aspmotoworld-master\\motoworld\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|solutionrelative:motoworld\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|c:\\users\\svgeo\\desktop\\aspmotoworld-master\\motoworld\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|solutionrelative:motoworld\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|c:\\users\\svgeo\\desktop\\aspmotoworld-master\\motoworld\\controllers\\motoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D4519DC-9AB4-4A01-AF16-E6B5F6B2EF2F}|MotoWorld\\MotoWorld.csproj|solutionrelative:motoworld\\controllers\\motoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "MotoWorld\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "MotoWorld\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAJYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T07:40:26.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MotoWorld\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MotoWorld\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T06:57:12.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "MotoWorld\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "MotoWorld\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T06:57:04.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "MotoWorld\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "MotoWorld\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T06:56:58.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MotoWorld\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MotoWorld\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T06:56:34.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MotoesController.cs",
+              "DocumentMoniker": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Controllers\\MotoesController.cs",
+              "RelativeDocumentMoniker": "MotoWorld\\Controllers\\MotoesController.cs",
+              "ToolTip": "C:\\Users\\svgeo\\Desktop\\ASPMotoWorld-master\\MotoWorld\\Controllers\\MotoesController.cs",
+              "RelativeToolTip": "MotoWorld\\Controllers\\MotoesController.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAhwKAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T09:56:48.589Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
